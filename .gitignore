@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# NLTK downloaded data (re-downloaded automatically on first run)
+nltk_data/
+
+# Streamlit
+.streamlit/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+*.log

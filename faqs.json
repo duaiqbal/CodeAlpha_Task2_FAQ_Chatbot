@@ -1,0 +1,86 @@
+[
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial Intelligence (AI) is a branch of computer science focused on building systems that can perform tasks which normally require human intelligence, such as understanding language, recognizing patterns, and making decisions."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine Learning is a subset of AI where computer systems learn patterns from data and improve their performance on a task without being explicitly programmed for every rule."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep Learning is a subset of machine learning that uses multi-layered artificial neural networks to automatically learn complex patterns from large amounts of data."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computing system loosely inspired by the human brain, made up of layers of interconnected nodes (neurons) that process and transform input data to produce an output."
+  },
+  {
+    "question": "What is natural language processing?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to understand, interpret, and generate human language, used in applications like chatbots and translation."
+  },
+  {
+    "question": "What is an LLM?",
+    "answer": "An LLM, or Large Language Model, is a type of AI model trained on massive amounts of text data that can understand and generate human-like language, such as GPT or Claude."
+  },
+  {
+    "question": "What is the difference between AI and machine learning?",
+    "answer": "AI is the broader concept of machines performing tasks intelligently, while machine learning is a specific approach to achieving AI by letting systems learn from data rather than following fixed rules."
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning is a machine learning approach where a model is trained on labeled data, meaning each training example has a known correct output that the model learns to predict."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning is a machine learning approach where a model finds patterns or groupings in data that has no labeled outputs, such as clustering similar items together."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is a machine learning approach where an agent learns to make decisions by taking actions in an environment and receiving rewards or penalties based on the outcomes."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that simulates human conversation, allowing users to interact with a system through text or voice to get information or complete tasks."
+  },
+  {
+    "question": "How does a chatbot understand user questions?",
+    "answer": "Chatbots typically preprocess and analyze user text, then compare it to known questions or intents using techniques like keyword matching, similarity scoring, or trained language models."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF, or Term Frequency-Inverse Document Frequency, is a technique that converts text into numerical vectors by weighing how important a word is to a document relative to a collection of documents."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity is a measure of how similar two vectors are by calculating the cosine of the angle between them, commonly used to compare text represented as TF-IDF vectors."
+  },
+  {
+    "question": "What is data preprocessing?",
+    "answer": "Data preprocessing is the process of cleaning and transforming raw data, such as removing punctuation, lowercasing text, and removing stopwords, so it can be used effectively by a model."
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is an organized collection of data, often in tabular or structured form, used to train, validate, or test a machine learning model."
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "answer": "Overfitting occurs when a model learns the training data too closely, including its noise, resulting in poor performance on new, unseen data."
+  },
+  {
+    "question": "What is a training dataset?",
+    "answer": "A training dataset is the portion of data used to teach a machine learning model by allowing it to learn patterns and relationships within that data."
+  },
+  {
+    "question": "What is Python used for in AI?",
+    "answer": "Python is a popular programming language for AI because of its simplicity and its rich ecosystem of libraries such as scikit-learn, TensorFlow, PyTorch, and NLTK."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate with each other and exchange data or functionality."
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing is the delivery of computing services such as storage, processing power, and software over the internet, allowing users to access resources without owning physical hardware."
+  }
+]
